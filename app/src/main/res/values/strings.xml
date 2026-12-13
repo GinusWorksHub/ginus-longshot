@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ginus LongShot</string>
+    <string name="a11y_desc">Permette a Ginus LongShot di scorrere la pagina da solo (modo Auto) e di mostrare il pannellino dei comandi durante la cattura. Non legge i contenuti delle altre app.</string>
+</resources>

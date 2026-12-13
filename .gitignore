@@ -1,0 +1,28 @@
+# Keystore e segreti: non vanno MAI pubblicati
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+local.properties
+.env
+.env.*
+!.env.example
+
+# Compilazione
+build/
+*.apk
+*.aab
+*.dex
+*.class
+.gradle/
+
+# Immagini di prova per i test (pagina_lunga.png ecc.)
+/test/*.png
+
+# Editor e sistema
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
